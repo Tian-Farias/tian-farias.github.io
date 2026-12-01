@@ -42,12 +42,12 @@ Cada versión es un capítulo. Agrega una sola capacidad y termina con una limit
 |------|------|-----------|
 | **Punto de partida** | Un chat mínimo con el modelo | [v000](https://github.com/Tian-Farias/LearningAgent/tree/main/lagent-v000) |
 | **1: memoria** | Que el agente recuerde la conversación con un costo acotado | [v001](https://github.com/Tian-Farias/LearningAgent/tree/main/lagent-v001) a [v003](https://github.com/Tian-Farias/LearningAgent/tree/main/lagent-v003) |
-| **2: de chat a agente** | Que pueda actuar, con límites, con evidencia de que terminó y con una memoria que puede consultar | v004 a v007 |
+| **2: de chat a agente** | Que pueda actuar, con límites, con evidencia de que terminó y con una memoria que puede consultar | [v004](https://github.com/Tian-Farias/LearningAgent/tree/main/lagent-v004) a v007 |
 | **3: observabilidad y aislamiento** | Ver qué pasa dentro del bucle y ejecutar las herramientas en un entorno aislado | v008 y v009 |
 | **4: escala** | Repartir el trabajo entre varios modelos y sub-agentes | v010 y v011 |
 {: .tabla-ajustada }
 
-Hoy están construidos el **punto de partida** y el **arco de la memoria**. El resto está en la [hoja de ruta](https://github.com/Tian-Farias/LearningAgent/blob/main/TODO.md) y va cambiando a medida que avanzo. Un ejemplo: [v003](https://github.com/Tian-Farias/LearningAgent/tree/main/lagent-v003) resume los mensajes viejos para ahorrar tokens, y al medirla descubrí que el resumen crecía hasta ocupar todo el espacio que le daba, lo que obligaba a compactar cada pocos turnos. Una salida es guardar lo resumido en un archivo que el agente pueda consultar, para que el resumen sea breve. Esa idea no estaba en el plan y hoy es v007, memoria consultable. Quedó dentro del **arco de chat a agente** porque el agente va a consultar ese archivo con herramientas (*tools*), que es la capacidad que se agrega en ese arco.
+Hoy están construidos el **punto de partida**, el **arco de la memoria** y el primer capítulo del **arco de chat a agente**. El resto está en la [hoja de ruta](https://github.com/Tian-Farias/LearningAgent/blob/main/TODO.md) y va cambiando a medida que avanzo. Un ejemplo: [v003](https://github.com/Tian-Farias/LearningAgent/tree/main/lagent-v003) resume los mensajes viejos para ahorrar tokens, y al medirla descubrí que el resumen crecía hasta ocupar todo el espacio que le daba, lo que obligaba a compactar cada pocos turnos. Una salida es guardar lo resumido en un archivo que el agente pueda consultar, para que el resumen sea breve. Esa idea no estaba en el plan y hoy es v007, memoria consultable. Quedó dentro del **arco de chat a agente** porque el agente va a consultar ese archivo con herramientas (*tools*), que es la capacidad que se agrega en ese arco.
 
 ## Medir en vez de suponer
 
@@ -89,8 +89,9 @@ Con OpenAI u OpenRouter cambian `API_KEY` y `MODEL`, y `BASE_URL` solo hace falt
 2. {% include post-link.html slug="learningagent-v001-memoria-de-la-conversacion" text="v001: recordar cuesta" %} (abre el **arco de la memoria**)
 3. {% include post-link.html slug="learningagent-v002-ventana-de-memoria" text="v002: la ventana que olvida" %}
 4. {% include post-link.html slug="learningagent-v003-compactacion-de-memoria" text="v003: resumir antes de olvidar" %} (cierra el **arco de la memoria**)
+5. {% include post-link.html slug="learningagent-v004-herramientas-y-bucle" text="v004: herramientas y bucle" %} (abre el **arco de chat a agente**)
 
-Los próximos capítulos llegan cuando el agente aprenda a hacer algo más que conversar.
+Los próximos capítulos llegan a medida que el agente aprenda a actuar con límites.
 
 ## El repositorio
 

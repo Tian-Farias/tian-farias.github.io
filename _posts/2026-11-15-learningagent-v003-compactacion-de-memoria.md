@@ -14,7 +14,7 @@ image:
 
 > **Serie LearningAgent** · **Arco 1: memoria**, capítulo 3 de 3 \\
 > ← **Anterior:** {% include post-link.html slug="learningagent-v002-ventana-de-memoria" text="v002, la ventana que olvida" %} \\
-> → **Siguiente:** v004, herramientas y bucle (en preparación) \\
+> → **Siguiente:** {% include post-link.html slug="learningagent-v004-herramientas-y-bucle" text="v004, herramientas y bucle" %} \\
 > [Repositorio en GitHub](https://github.com/Tian-Farias/LearningAgent)
 {: .prompt-info }
 
@@ -153,6 +153,6 @@ Con esto el **arco de la memoria** queda cerrado: el agente recuerda con un cost
 
 > **Serie LearningAgent** · **Arco 1: memoria**, capítulo 3 de 3 \\
 > ← **Anterior:** {% include post-link.html slug="learningagent-v002-ventana-de-memoria" text="v002, la ventana que olvida" %} \\
-> → **Siguiente:** v004, herramientas y bucle (en preparación) \\
+> → **Siguiente:** {% include post-link.html slug="learningagent-v004-herramientas-y-bucle" text="v004, herramientas y bucle" %} \\
 > [Repositorio en GitHub](https://github.com/Tian-Farias/LearningAgent)
 {: .prompt-info }
