@@ -9,7 +9,7 @@ toc: true
 comments: true
 image:
   path: /assets/img/learningagent-v004-herramientas-y-bucle.webp
-  alt: "Plano técnico de lagent-v004: el modelo emite un pedido de herramienta, el bucle del agente ejecuta read_file o current_time y devuelve el resultado con el id del pedido, y repite hasta que el modelo responde con texto"
+  alt: "Apunte a mano en un cuaderno cuadriculado sobre lagent-v004: el modelo que solo conversa, la herramienta como función más descripción, el bucle de pedir, ejecutar y devolver entre el modelo y run_tool, el borrado del turno fallido para no dejar pedidos huérfanos y las tres alertas que quedan para v005"
 ---
 
 > **Serie LearningAgent** · **Arco 2: de chat a agente**, capítulo 1 de 4 \\
