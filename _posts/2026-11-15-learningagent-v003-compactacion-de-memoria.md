@@ -143,7 +143,7 @@ Dejé este capítulo simple, con el problema a la vista. El segundo camino se co
 
 El resumen reemplaza. Los mensajes resumidos ya no se pueden recuperar, ni siquiera del archivo, y si el modelo omite algo al resumir, ese dato se pierde sin aviso. En una conversación larga el resumen condensa lo más antiguo para hacer espacio, y ese detalle tampoco vuelve. Es la mecánica detrás de lo que conté en [El vibe coding no deja rastro](/posts/el-vibe-coding-no-deja-rastro/#lo-que-el-agente-olvidaba): en conversaciones largas, lo dicho al principio termina resumido, y un resumen pierde detalle. Cada compactación es al menos una llamada más al modelo, y un resumen rechazado se paga igual.
 
-Con esto el **arco de la memoria** queda cerrado: el agente recuerda con un costo acotado. Pero todavía solo conversa, no puede hacer nada. El **arco 2, de chat a agente**, empieza con v004: herramientas y el bucle que las ejecuta.
+Con esto el **arco de la memoria** queda cerrado: el agente recuerda con un costo acotado. Pero todavía solo conversa, no puede hacer nada. El **arco 2, de chat a agente**, empieza con [v004](https://github.com/Tian-Farias/LearningAgent/tree/main/lagent-v004): herramientas y el bucle que las ejecuta.
 
 ## El repositorio
 
