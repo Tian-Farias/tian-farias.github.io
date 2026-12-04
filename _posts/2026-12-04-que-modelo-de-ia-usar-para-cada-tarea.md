@@ -35,6 +35,7 @@ Pienso los modelos como una escalera. Cada escalón sabe hacer lo mismo que el a
 | **Claude Sonnet 5.5** | El trabajo de todos los días | Redactar una propuesta, analizar una planilla, revisar un documento, programar |
 | **Claude Opus 5.5** | Problemas con muchas piezas | Diseñar una arquitectura, armar un plan con dependencias, analizar un documento largo con información contradictoria |
 | **Claude Fable 5.2** | Razonamiento especialmente exigente | Los casos donde Opus ya se quedó corto |
+{: .tabla-ajustada }
 
 Fuera de Anthropic, GPT-Codex de OpenAI está bien considerado para refactorizar varios archivos a la vez y para ejecuciones largas con agentes. La escalera funciona igual con cualquier proveedor: cada uno tiene su modelo chico, su modelo del día a día y su modelo pesado.
 
